@@ -2,7 +2,7 @@
 
 Hier documenteer ik een paar dingen die ik tijdens het testen heb gezien
 
-***
+
 
 ## Browser verschillen
 
