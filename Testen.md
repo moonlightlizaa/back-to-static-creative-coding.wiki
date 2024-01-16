@@ -16,6 +16,11 @@ Het eerste wat mij opvalt is dat de animatie het niet goed doet op Safari. Dat i
 
 
 **✅ Google Chrome**
+
+Hier is het resultaat in Google Chrome
+
 <img width="1512" alt="Screenshot 2024-01-16 at 19 12 48" src="https://github.com/moonlightlizaa/back-to-static-creative-coding/assets/106411511/9c3fdf2d-d9e5-4051-baf8-d3ab4e14a44e">
 
+
+**Hoe komt het?**
 
