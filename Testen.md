@@ -2,7 +2,7 @@
 
 ## Browser verschillen
 
-**Safari**
+**❌ Safari**
 
 Het eerste wat mij opvalt is dat de animatie het niet goed doet op Safari. Dat is heel vreemd, omdat het op er via Chrome wel uitziet zoals het moet. 
 
